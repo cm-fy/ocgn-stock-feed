@@ -4,79 +4,31 @@
 <title>OCGN Stock Price Feed</title>
 <link>https://cm-fy.github.io/ocgn-stock-feed/</link>
 <description>Near-real-time OCGN (Ocugen Inc.) stock price updates (including extended hours).</description>
-<lastBuildDate>Sat, 05 Dec 2026 00:15:48 -0300</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 02:22:54 -0300</lastBuildDate>
 <generator>fetch_stock_feed.py (custom)</generator>
 <image><url>https://cm-fy.github.io/ocgn-stock-feed/OCGN.png</url><title>OCGN Stock Price Feed</title><link>https://cm-fy.github.io/ocgn-stock-feed/</link></image>
 <item>
-<title><![CDATA[OCGN: $344.95 (+343.89, +32442.45% vs 1h ago) [00:15 -03] (overnight via stocktwits_browser)]]></title>
+<title><![CDATA[OCGN: $346.65 (+345.59, +32602.83% vs 1h ago) [02:20 -03] (overnight via stocktwits_browser)]]></title>
 <link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261205-0015-ocgn</guid>
-<pubDate>Fri, 04 Dec 2026 22:15:00 -0500</pubDate>
+<guid>ocgn-20261207-0220-ocgn</guid>
+<pubDate>Mon, 07 Dec 2026 00:20:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>OCGN Stock Price Update</h2>
-<p><strong>Price:</strong> $344.95</p>
+<p><strong>Price:</strong> $346.65</p>
 <p><strong>Previous Close:</strong> $1.06</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-05 00:15 -03</p>
-</div><br/><small>Published: 00:15 -03</small>]]></description>
-</item>
-<item>
-<title><![CDATA[OCGN: $1.06 [21:50 -03]]]></title>
-<link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261204-2150-ocgn</guid>
-<pubDate>Fri, 04 Dec 2026 19:50:00 -0500</pubDate>
-<description><![CDATA[<div>
-<h2>OCGN Stock Price Update</h2>
-<p><strong>Price:</strong> $1.06</p>
-<p><strong>Previous Close:</strong> $1.06</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-04 21:50 -03</p>
-</div><br/><small>Published: 21:50 -03</small>]]></description>
-</item>
-<item>
-<title><![CDATA[OCGN: $1.05 [21:45 -03]]]></title>
-<link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261204-2145-ocgn</guid>
-<pubDate>Fri, 04 Dec 2026 19:45:00 -0500</pubDate>
-<description><![CDATA[<div>
-<h2>OCGN Stock Price Update</h2>
-<p><strong>Price:</strong> $1.05</p>
-<p><strong>Previous Close:</strong> $1.06</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-04 21:45 -03</p>
-</div><br/><small>Published: 21:45 -03</small>]]></description>
-</item>
-<item>
-<title><![CDATA[OCGN: $1.06 [21:20 -03]]]></title>
-<link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261204-2120-ocgn</guid>
-<pubDate>Fri, 04 Dec 2026 19:20:00 -0500</pubDate>
-<description><![CDATA[<div>
-<h2>OCGN Stock Price Update</h2>
-<p><strong>Price:</strong> $1.06</p>
-<p><strong>Previous Close:</strong> $1.06</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-04 21:20 -03</p>
-</div><br/><small>Published: 21:20 -03</small>]]></description>
-</item>
-<item>
-<title><![CDATA[OCGN: $1.05 [21:15 -03]]]></title>
-<link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261204-2115-ocgn</guid>
-<pubDate>Fri, 04 Dec 2026 19:15:00 -0500</pubDate>
-<description><![CDATA[<div>
-<h2>OCGN Stock Price Update</h2>
-<p><strong>Price:</strong> $1.05</p>
-<p><strong>Previous Close:</strong> $1.06</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-04 21:15 -03</p>
-</div><br/><small>Published: 21:15 -03</small>]]></description>
+<p><strong>Timestamp (BRT):</strong> 2026-12-07 02:20 -03</p>
+</div><br/><small>Published: 02:20 -03</small>]]></description>
 </item>
 <item>
 <title><![CDATA[OCGN: $1.06 [21:00 -03]]]></title>
 <link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261204-2100-ocgn</guid>
-<pubDate>Fri, 04 Dec 2026 19:00:00 -0500</pubDate>
+<guid>ocgn-20261206-2100-ocgn</guid>
+<pubDate>Sun, 06 Dec 2026 19:00:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>OCGN Stock Price Update</h2>
 <p><strong>Price:</strong> $1.06</p>
 <p><strong>Previous Close:</strong> $1.06</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-04 21:00 -03</p>
+<p><strong>Timestamp (BRT):</strong> 2026-12-06 21:00 -03</p>
 </div><br/><small>Published: 21:00 -03</small>]]></description>
 </item>
 </channel>
