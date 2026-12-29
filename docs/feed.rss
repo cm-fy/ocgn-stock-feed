@@ -4,56 +4,92 @@
 <title>OCGN Stock Price Feed</title>
 <link>https://cm-fy.github.io/ocgn-stock-feed/</link>
 <description>Near-real-time OCGN (Ocugen Inc.) stock price updates (including extended hours).</description>
-<lastBuildDate>Tue, 29 Dec 2026 01:37:12 -0300</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 10:00:51 -0300</lastBuildDate>
 <generator>fetch_stock_feed.py (custom)</generator>
 <image><url>https://cm-fy.github.io/ocgn-stock-feed/OCGN.png</url><title>OCGN Stock Price Feed</title><link>https://cm-fy.github.io/ocgn-stock-feed/</link></image>
 <item>
-<title><![CDATA[OCGN: $0.88 (-0.00, -0.01% vs 1h ago) [01:35 -03] (overnight via stocktwits_browser)]]></title>
+<title><![CDATA[OCGN: $0.88 (-0.02, -1.97% vs 1h ago) [09:45 -03]]]></title>
 <link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261229-0135-ocgn</guid>
-<pubDate>Mon, 28 Dec 2026 23:35:00 -0500</pubDate>
+<guid>ocgn-20261229-0945-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 07:45:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>OCGN Stock Price Update</h2>
 <p><strong>Price:</strong> $0.88</p>
 <p><strong>Previous Close:</strong> $0.88</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-29 01:35 -03</p>
-</div><br/><small>Published: 01:35 -03</small>]]></description>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 09:45 -03</p>
+</div><br/><small>Published: 09:45 -03</small>]]></description>
 </item>
 <item>
-<title><![CDATA[OCGN: $0.88 [21:25 -03]]]></title>
+<title><![CDATA[OCGN: $0.87 (-0.03, -3.10% vs 1h ago) [09:15 -03]]]></title>
 <link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261228-2125-ocgn</guid>
-<pubDate>Mon, 28 Dec 2026 19:25:00 -0500</pubDate>
+<guid>ocgn-20261229-0915-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 07:15:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>OCGN Stock Price Update</h2>
+<p><strong>Price:</strong> $0.87</p>
+<p><strong>Previous Close:</strong> $0.88</p>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 09:15 -03</p>
+</div><br/><small>Published: 09:15 -03</small>]]></description>
+</item>
+<item>
+<title><![CDATA[OCGN: $0.88 (-0.02, -2.32% vs 1h ago) [09:10 -03]]]></title>
+<link>https://finance.yahoo.com/quote/OCGN</link>
+<guid>ocgn-20261229-0910-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 07:10:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>OCGN Stock Price Update</h2>
 <p><strong>Price:</strong> $0.88</p>
 <p><strong>Previous Close:</strong> $0.88</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-28 21:25 -03</p>
-</div><br/><small>Published: 21:25 -03</small>]]></description>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 09:10 -03</p>
+</div><br/><small>Published: 09:10 -03</small>]]></description>
 </item>
 <item>
-<title><![CDATA[OCGN: $0.89 [21:05 -03]]]></title>
+<title><![CDATA[OCGN: $0.87 (-0.03, -3.10% vs 1h ago) [09:05 -03]]]></title>
 <link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261228-2105-ocgn</guid>
-<pubDate>Mon, 28 Dec 2026 19:05:00 -0500</pubDate>
+<guid>ocgn-20261229-0905-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 07:05:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>OCGN Stock Price Update</h2>
+<p><strong>Price:</strong> $0.87</p>
+<p><strong>Previous Close:</strong> $0.88</p>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 09:05 -03</p>
+</div><br/><small>Published: 09:05 -03</small>]]></description>
+</item>
+<item>
+<title><![CDATA[OCGN: $0.90 (+0.02, +2.01% vs 1h ago) [07:35 -03]]]></title>
+<link>https://finance.yahoo.com/quote/OCGN</link>
+<guid>ocgn-20261229-0735-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 05:35:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>OCGN Stock Price Update</h2>
+<p><strong>Price:</strong> $0.90</p>
+<p><strong>Previous Close:</strong> $0.88</p>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 07:35 -03</p>
+</div><br/><small>Published: 07:35 -03</small>]]></description>
+</item>
+<item>
+<title><![CDATA[OCGN: $0.89 (+0.01, +1.12% vs 1h ago) [07:00 -03]]]></title>
+<link>https://finance.yahoo.com/quote/OCGN</link>
+<guid>ocgn-20261229-0700-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 05:00:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>OCGN Stock Price Update</h2>
 <p><strong>Price:</strong> $0.89</p>
 <p><strong>Previous Close:</strong> $0.88</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-28 21:05 -03</p>
-</div><br/><small>Published: 21:05 -03</small>]]></description>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 07:00 -03</p>
+</div><br/><small>Published: 07:00 -03</small>]]></description>
 </item>
 <item>
-<title><![CDATA[OCGN: $0.88 [21:00 -03]]]></title>
+<title><![CDATA[OCGN: $0.88 [04:00 -03]]]></title>
 <link>https://finance.yahoo.com/quote/OCGN</link>
-<guid>ocgn-20261228-2100-ocgn</guid>
-<pubDate>Mon, 28 Dec 2026 19:00:00 -0500</pubDate>
+<guid>ocgn-20261229-0400-ocgn</guid>
+<pubDate>Tue, 29 Dec 2026 02:00:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>OCGN Stock Price Update</h2>
 <p><strong>Price:</strong> $0.88</p>
 <p><strong>Previous Close:</strong> $0.88</p>
-<p><strong>Timestamp (BRT):</strong> 2026-12-28 21:00 -03</p>
-</div><br/><small>Published: 21:00 -03</small>]]></description>
+<p><strong>Timestamp (BRT):</strong> 2026-12-29 04:00 -03</p>
+</div><br/><small>Published: 04:00 -03</small>]]></description>
 </item>
 </channel>
 </rss>
